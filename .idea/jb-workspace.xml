@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WorkspaceSettings">
+    <project name="wp-plugin" path="$PROJECT_DIR$/wp-plugin" />
+    <project name="website" path="$PROJECT_DIR$/website" />
+    <project name="app" path="$PROJECT_DIR$/app" />
+    <option name="workspace" value="true" />
+  </component>
+</project>
